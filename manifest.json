@@ -1,0 +1,25 @@
+{
+  "name": "Afrin Electronics",
+  "short_name": "Afrin Electronics",
+  "description": "আফরিন ইলেকট্রনিক্স, নন্দীগ্রাম, পূর্ব মেদিনীপুর",
+  "lang": "bn",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0F2236",
+  "theme_color": "#0F2236",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
